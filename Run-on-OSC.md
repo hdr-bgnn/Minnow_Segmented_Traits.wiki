@@ -14,7 +14,8 @@ module purge
 ```
 
 ## Run Workflow
-Before running the workflow you may want to change the `config/config.yaml` `limit_images: 20` setting to `limit_images: ""` to process the entire dataset.
+Before running the workflow you may want to change the `config/config.yaml` `limit_images: 20` setting to `limit_images: ""`.
+This will setup the workflow to process the entire dataset.
 
 The following commands
 - load the conda environment module
