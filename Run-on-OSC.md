@@ -4,7 +4,7 @@ The following commands should be run from a login node after cloning this repo.
 ## Install Snakemake
 ```console
 module load miniconda3/23.3.1-py310
-conda create -c conda-forge -c bioconda -n snakemake snakemake mamba
+conda create -c conda-forge -c bioconda -n snakemake snakemake=7.32.4 mamba=1.5.3
 module purge
 ```
 
