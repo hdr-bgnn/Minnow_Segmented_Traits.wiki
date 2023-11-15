@@ -1,4 +1,4 @@
-Welcome to the Minnow_Segmented_Traits] documentation!
+Welcome to the Minnow_Segmented_Traits documentation!
 
 
 
