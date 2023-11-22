@@ -33,8 +33,8 @@ The following commands
 ```console
 module load miniconda3/23.3.1-py310
 source activate snakemake
-export APPTAINER_CACHEDIR=/fs/ess/scratch/PAS2136/meghan-singularity-cache
-export APPTAINER_TMPDIR=/fs/ess/scratch/PAS2136/meghan-singularity-cache
+export APPTAINER_CACHEDIR=/fs/ess/scratch/PAS2136/minnows-singularity-cache
+export APPTAINER_TMPDIR=/fs/ess/scratch/PAS2136/minnows-singularity-cache
 sbatch --account=PAS2136 run-workflow.sh
 ```
 
