@@ -14,7 +14,7 @@ module purge
 ```
 
 ## Run Workflow
-Before running the workflow you may want to change the `config/config.yaml` `limit_images: 20` setting to `limit_images: ""`.
+Before running the workflow you may want to change the `config/config.yaml` `limit_images: 20` setting to `limit_images: ""`. Be aware that downloading the all images and running the workflow takes a couple of hours.
 This will setup the workflow to process the entire dataset.
 
 On OSC pulling large containers can fail with the default Singularity/Apptainer settings.
