@@ -18,7 +18,7 @@ Before running the workflow you may want to change the `config/config.yaml` `lim
 This will setup the workflow to process the entire dataset.
 
 On OSC pulling large containers can fail with the default Singularity/Apptainer settings.
-See OSC article[Failed to pull a large Docker image])(https://www.osc.edu/resources/available_software/software_list/singularity#known_issues).
+See OSC article[Failed to pull a large Docker image](https://www.osc.edu/resources/available_software/software_list/singularity#known_issues).
 To avoid this issue create a cache directory within the scratch space and set environment variables so it will be used.
 ```
 mkdir /fs/ess/scratch/PAS2136/minnows-singularity-cache
