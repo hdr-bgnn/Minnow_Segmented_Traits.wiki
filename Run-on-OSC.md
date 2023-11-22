@@ -17,14 +17,24 @@ module purge
 Before running the workflow you may want to change the `config/config.yaml` `limit_images: 20` setting to `limit_images: ""`.
 This will setup the workflow to process the entire dataset.
 
+On OSC pulling large containers can fail with the default Singularity/Apptainer settings.
+See OSC article[Failed to pull a large Docker image])(https://www.osc.edu/resources/available_software/software_list/singularity#known_issues).
+To avoid this issue create a cache directory within the scratch space and set environment variables so it will be used.
+```
+mkdir /fs/ess/scratch/PAS2136/minnows-singularity-cache
+```
+
 The following commands
 - load the conda environment module
 - activate the snakemake conda environment
+- configure Apptainer/Singularity to use the scratch cache directory
 - start the sbatch job
 
 ```console
 module load miniconda3/23.3.1-py310
 source activate snakemake
+export APPTAINER_CACHEDIR=/fs/ess/scratch/PAS2136/meghan-singularity-cache
+export APPTAINER_TMPDIR=/fs/ess/scratch/PAS2136/meghan-singularity-cache
 sbatch --account=PAS2136 run-workflow.sh
 ```
 
