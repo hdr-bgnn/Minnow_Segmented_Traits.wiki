@@ -20,7 +20,7 @@ Run the following command to spin up a Docker container with a known good Snakem
 sudo docker run --privileged -it -v $(pwd):/src -w /src snakemake/snakemake:v7.12.1 bash
 ```
 Depending on your docker setup `sudo` may not be required.
-On Windows the `$(pwd)` portion of the above command may need to be replaced with a windows equivalent.
+On Windows the `$(pwd)` portion of the above command may need to be replaced with a Windows equivalent.
 
 ### Run the workflow
 The following command will run the workflow using Singularity and Conda.
