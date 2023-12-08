@@ -28,7 +28,7 @@ Singularity is needed to pull the ML containers and Conda is used for the surrou
 ```
 snakemake --jobs 1 --use-singularity --use-conda
 ```
-If you encounter issues with the workflow downloading containers you should re-run the workflow.
+If you encounter issues with the workflow downloading containers you should re-run the above command.
 The nested container software can have intermittent issues downloading containers.
 
 ### Cleanup
